@@ -16,7 +16,23 @@
 
 ### 📅 Week 13
 
-#### Kick-off 
+#### Kick-off (1 mei)
+
+* mijn bestaande to-do's nagelopen en deze refined
+* mijn bestaande user stories nagelopen en hier milestones van gemaakt (zodat we hier kleine taken met labels aan kunnen hangen)
+* mijn bestaande "let op's" nagelopen en hier DOD's van gemaakt
+
+* Figma Tokens Studio opnieuw gekoppeld aan GitHub
+* tokens kennis opgefrist + getest of ik tokens kon aanpassen
+* nieuwe kleur (Sulkinroom) toegevoegd (deze als aanvulling op Petrol wellicht een betere optie dan Rosewood/Maroon)
+<img width="250" src="https://github.com/TessaViergever/frameless.io/assets/112861180/1e99bee9-99d5-4e29-90cf-dd7e2f9db6cb">
+
+* linting branch aangemaakt op bestaande Frameless repo en example repository van NLDS als template gebruikt voor de linting config files
+
+#### project board (2 mei)
+* nieuwe repository met complete set-up (door Robbert) = veel efficiënter dan onze copy/paste sessies
+* wiki met de DOD's aangemaakt op deze repo
+* project board gekoppeld
 
 ## Ontwerpen
 
