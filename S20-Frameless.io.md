@@ -12,6 +12,8 @@
 * 🌐 [project board](https://github.com/orgs/frameless/projects/36)
 * 🌐 [Repository](https://github.com/frameless/website)
 
+#
+
 ## Analyseren
 
 ### 📅 Week 13
@@ -21,6 +23,9 @@
 * mijn bestaande to-do's nagelopen en deze refined
 * mijn bestaande user stories nagelopen en hier milestones van gemaakt (zodat we hier kleine taken met labels aan kunnen hangen)
 * mijn bestaande "let op's" nagelopen en hier DOD's van gemaakt
+* side uitleg over verschillende opties van werken met branches/ontwikkelomgevingen
+
+<img width="300" src="https://github.com/TessaViergever/frameless.io/assets/112861180/9038291f-d5fd-47d4-b712-2007e9b926e7">
 
 * Figma Tokens Studio opnieuw gekoppeld aan GitHub
 * tokens kennis opgefrist + getest of ik tokens kon aanpassen
@@ -29,15 +34,24 @@
 
 * linting branch aangemaakt op bestaande Frameless repo en example repository van NLDS als template gebruikt voor de linting config files
 
-#### project board (2 mei)
+#### Project board (2 mei)
 * nieuwe repository met complete set-up (door Robbert) = veel efficiënter dan onze copy/paste sessies
 * wiki met de DOD's aangemaakt op deze repo
 * project board gekoppeld
+* 
+
+#
 
 ## Ontwerpen
 
+#
+
 ## Bouwen
 
+#
+
 ## Integreren
+
+#
 
 ## Testen
