@@ -34,11 +34,31 @@
 
 * linting branch aangemaakt op bestaande Frameless repo en example repository van NLDS als template gebruikt voor de linting config files
 
-#### Project board (2 mei)
+#### Project board / new repo (2 mei)
 * nieuwe repository met complete set-up (door Robbert) = veel efficiënter dan onze copy/paste sessies
 * wiki met de DOD's aangemaakt op deze repo
 * project board gekoppeld
-* 
+* example -> frameless: eerst zelf (verkeerde volgorde yolijn slack + readme)
+* example -> frameless: samen met Marwa (en later hulp Rowan)
+* PR gemaakt 
+
+#### PR Deploy fail fix (3mei)
+* PR#26 refactor/example-to-frameless had een deployment fail. In de logs gekeken, onverwachte example tokens gevonden, aangepast en daarmee deployment error opgelost. 
+
+### 📅 Week 13
+
+#### PR + Conventions (6 mei)
+* huidige taken verdeeld (Marwa header + utrecht headings, Tessa logo + utrecht paragraph)
+* wat afspraken met Marwa gemaakt over mappen structuur (componenten eigen folder met daarin bijbehorende files)
+* afspraken over branches gemaakt (feature/logo-component etc.) [bron](https://medium.com/@abhay.pixolo/naming-conventions-for-git-branches-a-cheatsheet-8549feca2534)
+* PR#26 doorgelopen met Yolijn
+* PR#26 feedback aangepast + Marwa
+* PR#26 klaargezet + opnieuw feedback ontvangen + aangepast 
+* PR#26 merge (+ fail: onderzoek - dependabot/actions -> is voor Yolijn/Robbert)
+
+#### (7 mei)
+
+#### (8 mei)/
 
 #
 
